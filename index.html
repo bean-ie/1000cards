@@ -1,0 +1,119 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>1000 Cards</title>
+    <style>
+    :root {
+      --bg: #f5f6fa;
+      --card-bg: #ffffff;
+      --text: #080808;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --green: #1cae37;
+      --red: #f53026;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 2rem 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .game {
+        display: flex;
+        flex-direction: row;
+        align-self: center;
+    }
+
+    .container {
+        max-width: 560px;
+        width: 100%;
+        background: var(--card-bg);
+        padding: 1.5rem;
+        border-radius: 4px;
+        border: 1px solid rgba(0,0,0,0.25);
+        border-top: 3px solid black;
+        border-bottom: 3px solid black;
+        align-self: center;
+    }
+
+    .fetchingtext {
+        color: #ffffff;
+    }
+
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.5rem;
+      text-align: center;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .art-wrapper {
+      width: 100%;
+      max-width: 560px;
+      aspect-ratio: 626 / 457;
+      background: #0d1117;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .art-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    textarea {
+      width: 100%;
+      box-sizing: border-box;
+      min-height: 110px;
+      padding: 0.75rem;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+      background: var(--card-bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 1rem;
+      resize: vertical;
+      margin-bottom: 1rem;
+    }
+
+    textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    </style>
+</head>
+<body>
+    <h1>1000 Cards</h1>
+    <div class="subtitle">I believe an average Magic player knows 1000 cards by just their art.<br>Can you prove me right?</div>
+    <div class="subtitle" id="date-label">Daily Challenge</div>
+    <div class="game">
+        <div class="art-wrapper">
+            <span class="fetchingtext" id="loading-text">Fetching today's art from Scryfall...</span>
+            <img id="card-art" alt="Magic card artwork" />
+        </div>
+        <div class="container">
+            <textarea></textarea>
+        </div>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
