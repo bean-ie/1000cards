@@ -193,7 +193,6 @@ textarea:focus {
 }
 
 .copy-button {
-
     background-color: var(--green);
     color: var(--whitetext);
     border-radius: 6px;
@@ -214,6 +213,18 @@ textarea:focus {
     cursor: pointer;
     text-align: center;
     font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.infinite-button {
+    background-color: var(--accent);
+    color: var(--whitetext);
+    border-radius: 6px;
+    border: 1px solid #30363d;
+    padding: 10px 50px;
+    cursor: pointer;
+    font-family: inherit;
+    align-self: center;
     font-size: 0.95rem;
 }
 

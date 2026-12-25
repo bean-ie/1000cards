@@ -2,6 +2,7 @@ const SCRYFALL_HEADERS = {
   Accept: "application/json",
 };
 const delay = (ms) => new Promise((r) => setTimeout(r, ms));
+let gamemode = "daily";
 
 function getTodayUTC() {
   return new Date().toISOString().split("T")[0];
@@ -26,6 +27,7 @@ function createSeededRandom(seed) {
 
 let todaysCards = [];
 let currentIndex;
+let currentRandomCard;
 
 async function loadDailyCards() {
   const today = getTodayUTC();
@@ -82,19 +84,43 @@ async function loadDailyCards() {
     updateCard();
 
   } catch (err) {
-    document.getElementById("loading-text").textContent =
-      "Failed to load card from Scryfall. Please refresh.";
-    console.error(err);
+        document.getElementById("loading-text").textContent =
+            "Failed to load card from Scryfall. Please refresh.";
+        console.error(err);
   }
 }
 
+async function getRandomCard() {
+    const query = encodeURIComponent(
+    "(edhrec<2500 edhrec>100 layout:normal game:paper) and ((t:land otag:utility-land) or (-t:land))"
+    );
+    const urlStart = "https://api.scryfall.com/cards/random?q=";
+
+    try {
+
+        const res = await fetch(`${urlStart}${query}`, { headers: SCRYFALL_HEADERS });
+        const data = await res.json();
+        currentRandomCard = data;
+
+    } catch (err) {
+        document.getElementById("loading-text").textContent =
+            "Failed to load card from Scryfall. Please refresh.";
+        console.error(err);
+    }
+}
+
 function updateCard() {
-    const card = todaysCards[currentIndex];
+    let card;
+    if (gamemode == "daily") {
+        card = todaysCards[currentIndex];
+        document.getElementById("card-number").innerText = `${currentIndex + 1}/7`
+    } else if (gamemode == "infinite") {
+        document.getElementById("card-number").style.display = "none";
+        card = currentRandomCard;
+    }
     resetGuessFields();
-    currentCard = card;
     renderCard(card);
     switchInputsEnable(true);
-    document.getElementById("card-number").innerText = `${currentIndex + 1}/7`
 }
 
 function renderCard(card) {
@@ -149,30 +175,46 @@ function setResult(element, result) {
 function submitGuess() {
     switchInputsEnable(false);
     const img = document.getElementById("card-art");
-    img.src = todaysCards[currentIndex].image_uris.normal;
+    if (gamemode == "daily") {
+        img.src = todaysCards[currentIndex].image_uris.normal;
+    } else if (gamemode == "infinite") {
+        img.src = currentRandomCard.image_uris.normal;
+    }
     const guesses = readGuesses();
-    const nameResult = getStringSimilarity(guesses.name, todaysCards[currentIndex].name);
-    const manaResult = getManaCostSimilarity(guesses.mana, todaysCards[currentIndex].mana_cost);
-    const typeResult = getStringSimilarity(normalizeOracleText(guesses.type), normalizeOracleText(todaysCards[currentIndex].type_line));
-    const rulesResult = getStringSimilarity(normalizeOracleText(guesses.oracle, todaysCards[currentIndex].name), normalizeOracleText(todaysCards[currentIndex].oracle_text));
+    let currentCard;
+    if (gamemode == "daily") {
+        currentCard = todaysCards[currentIndex];
+    } else if (gamemode == "infinite") {
+        currentCard = currentRandomCard;
+        getRandomCard();
+    }
+    const nameResult = getStringSimilarity(guesses.name, currentCard.name);
+    const manaResult = getManaCostSimilarity(guesses.mana, currentCard.mana_cost);
+    const typeResult = getStringSimilarity(normalizeOracleText(guesses.type), normalizeOracleText(currentCard.type_line));
+    const rulesResult = getStringSimilarity(normalizeOracleText(guesses.oracle, currentCard.name), normalizeOracleText(currentCard.oracle_text));
     showResults(nameResult, manaResult, typeResult, rulesResult);
-    const totalScore = Math.round((nameResult + manaResult + typeResult + rulesResult) / 4);
-    console.log(totalScore);
-    const today = getTodayUTC();
-    const state = getDailyState(today);
-
-    if (state.roundTotals.length === currentIndex) {
-        state.roundTotals.push(totalScore);
-        saveDailyState(state);
+    if (gamemode == "daily") {
+        const totalScore = Math.round((nameResult + manaResult + typeResult + rulesResult) / 4);
+        const today = getTodayUTC();
+        const state = getDailyState(today);
+    
+        if (state.roundTotals.length === currentIndex) {
+            state.roundTotals.push(totalScore);
+            saveDailyState(state);
+        }
     }
 }
 
-function next() {
-    if (currentIndex < 6) {
-        currentIndex++;
+async function next() {
+    if (gamemode == "daily") {
+        if (currentIndex < 6) {
+            currentIndex++;
+            updateCard();
+        } else {
+            showFinalScore();
+        }
+    } else if (gamemode == "infinite") {
         updateCard();
-    } else {
-        showFinalScore();
     }
 }
 
@@ -325,6 +367,14 @@ async function copyResultsToClipboard() {
     const btn = document.getElementById("share-button");
     btn.innerText = "Copied!";
     setTimeout(() => (btn.innerText = "Share Results"), 2000);
+}
+
+async function switchToInfinite() {
+    document.getElementById("finalmodal").style.display = "none";
+    document.getElementById("date-label").textContent = `Infinite Mode`;
+    gamemode = "infinite";
+    await getRandomCard();
+    updateCard();
 }
 
 loadDailyCards();
