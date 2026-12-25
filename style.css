@@ -49,6 +49,41 @@ body {
     color: var(--text)
 }
 
+.finalmodal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.25);
+}
+
+.finalmodal-container {
+    background-color: var(--card-bg);
+    margin: auto;
+    padding: 1.5rem;
+    border-radius: 4px;
+    border: 1px solid rgba(0,0,0,0.25);
+    border-top: 3px solid black;
+    border-bottom: 3px solid black;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.finalmodal-text {
+    text-align: center;
+    font-family: inherit;
+    font-size: 1.5rem;
+    color: var(--text)
+}
+
 .container {
     width: 350px;
     background: var(--card-bg);
@@ -146,6 +181,19 @@ textarea:focus {
 }
 
 .next-button {
+    background-color: var(--green);
+    color: var(--whitetext);
+    border-radius: 6px;
+    border: 1px solid #30363d;
+    padding: 10px 50px;
+    cursor: pointer;
+    font-family: inherit;
+    align-self: center;
+    font-size: 0.95rem;
+}
+
+.copy-button {
+
     background-color: var(--green);
     color: var(--whitetext);
     border-radius: 6px;

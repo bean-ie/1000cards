@@ -71,6 +71,14 @@ async function loadDailyCards() {
     })
 
     currentIndex = 0;
+
+    const state = getDailyState(today);
+    if (state.roundTotals.length >= todaysCards.length) {
+        showFinalScore(state);
+    } else {
+        currentIndex = state.roundTotals.length;
+    }
+
     updateCard();
 
   } catch (err) {
@@ -129,7 +137,7 @@ function showResults(nameRes, manaRes, typeRes, rulesRes) {
     setResult(document.getElementById("manaResult"), manaRes);
     setResult(document.getElementById("typelineResult"), typeRes);
     setResult(document.getElementById("rulestextResult"), rulesRes);
-    setResult(document.getElementById("totalResult"), (nameRes + manaRes + typeRes + rulesRes)/4);
+    setResult(document.getElementById("totalResult"), Math.round((nameRes + manaRes + typeRes + rulesRes)/4));
 }
 
 function setResult(element, result) {
@@ -148,6 +156,15 @@ function submitGuess() {
     const typeResult = getStringSimilarity(normalizeOracleText(guesses.type), normalizeOracleText(todaysCards[currentIndex].type_line));
     const rulesResult = getStringSimilarity(normalizeOracleText(guesses.oracle, todaysCards[currentIndex].name), normalizeOracleText(todaysCards[currentIndex].oracle_text));
     showResults(nameResult, manaResult, typeResult, rulesResult);
+    const totalScore = Math.round((nameResult + manaResult + typeResult + rulesResult) / 4);
+    console.log(totalScore);
+    const today = getTodayUTC();
+    const state = getDailyState(today);
+
+    if (state.roundTotals.length === currentIndex) {
+        state.roundTotals.push(totalScore);
+        saveDailyState(state);
+    }
 }
 
 function next() {
@@ -155,8 +172,25 @@ function next() {
         currentIndex++;
         updateCard();
     } else {
-
+        showFinalScore();
     }
+}
+
+function getDailyState(today) {
+    const saved = localStorage.getItem(`1000cards-${today}`);
+    if (saved) {
+        return JSON.parse(saved);
+    }
+    else {
+        return {
+            date: today,
+            roundTotals: [],
+        };
+    }
+}
+
+function saveDailyState(state) {
+    localStorage.setItem(`1000cards-${state.date}`, JSON.stringify(state));
 }
 
 function normalizeOracleText(text, cardName) {
@@ -249,6 +283,48 @@ function getStringSimilarity(str1, str2) {
     const distance = matrix[str1.length][str2.length];
     const maxLength = Math.max(str1.length, str2.length);
     return Math.round(((maxLength - distance) / maxLength) * 100);
+}
+
+function showFinalScore() {
+    document.getElementById("finalmodal").style.display = "block";
+    document.getElementById("finalmodal-text").innerText = buildShareableText(getDailyState(getTodayUTC()));
+}
+
+function getScoreEmoji(percentage) {
+    if (percentage >= 75) return "🟩";
+    if (percentage >= 50) return "🟨";
+    if (percentage >= 25) return "🟧";
+    return "🟥";
+}
+
+function buildShareableText(state) {
+    const averageScore = Math.round(
+        state.roundTotals.reduce((sum, val) => sum + val, 0) / state.roundTotals.length
+    );
+
+    const lines = state.roundTotals.map( 
+        (percentage, index) => `Card #${index+1}: ${getScoreEmoji(percentage)} ${percentage}%`
+    );
+
+    return [
+        `1000 Cards • ${state.date}`,
+        "",
+        ...lines,
+        "",
+        `Final Score: ${getScoreEmoji(averageScore)} ${averageScore}%`,
+    ].join("\n");
+}
+
+async function copyResultsToClipboard() {
+    const today = getTodayUTC();
+    const state = getDailyState(today);
+    const shareText = buildShareableText(state);
+    
+    await navigator.clipboard.writeText(shareText);
+
+    const btn = document.getElementById("share-button");
+    btn.innerText = "Copied!";
+    setTimeout(() => (btn.innerText = "Share Results"), 2000);
 }
 
 loadDailyCards();
