@@ -4,6 +4,10 @@ const SCRYFALL_HEADERS = {
 const delay = (ms) => new Promise((r) => setTimeout(r, ms));
 let gamemode = "daily";
 
+const query = encodeURIComponent(
+        "prefer:oldest (edhrec<2500 edhrec>100 layout:normal is:default) and ((t:land otag:utility-land) or (-t:land))"
+    );
+
 function getTodayUTC() {
   return new Date().toISOString().split("T")[0];
 }
@@ -34,9 +38,6 @@ async function loadDailyCards() {
   document.getElementById("date-label").textContent = `Daily Challenge - ${today} (UTC)`;
   let randomHash = hashString(`1000cards-${today}`);
 
-  const query = encodeURIComponent(
-    "(edhrec<2500 edhrec>100 layout:normal game:paper) and ((t:land otag:utility-land) or (-t:land))"
-  );
   const urlStart = "https://api.scryfall.com/cards/search?q=";
 
   try {
@@ -91,9 +92,6 @@ async function loadDailyCards() {
 }
 
 async function getRandomCard() {
-    const query = encodeURIComponent(
-    "(edhrec<2500 edhrec>100 layout:normal game:paper) and ((t:land otag:utility-land) or (-t:land))"
-    );
     const urlStart = "https://api.scryfall.com/cards/random?q=";
 
     try {
