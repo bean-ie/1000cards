@@ -11,6 +11,8 @@
     <h1>1000 Cards</h1>
     <div class="subtitle">I believe an average Magic player knows 1000 cards by just their art.<br>Can you prove me right?</div>
     <div class="subtitle" id="date-label">Daily Challenge</div>
+    <h1 id="card-number">1/7</h1>
+
     <div class="game">
         <div class="art-wrapper">
             <span class="fetchingtext" id="loading-text">Fetching today's art from Scryfall...</span>
@@ -35,18 +37,39 @@
                 <div class="field-group">
                     <textarea id="guess-oracle" placeholder="Rules Text"></textarea>
                 </div>
-
-                <div class="form-row pt-row" id="pt-container">
-                    <div class="field-group pt-box">
-                        <input type="text" id="guess-pt" placeholder="P/T" />
-                    </div>
-                </div>
                 
-                <button class="submit-button" id="submit-button">Submit Guess</button>
+                <button class="submit-button" id="submit-button" onclick="submitGuess();">Submit Guess</button>
 
             </div>
         </div>
     </div>
+
+    <div id="resultsContainer" class="results">
+        <div class="results-container"> 
+            <div class="results-row">
+                <span class="results-element">Name:</span>
+                <span class="results-element" id="nameResult">45%</span>
+            </div>
+            <div class="results-row">
+                <span class="results-element">Mana Cost:</span>
+                <span class="results-element" id="manaResult">45%</span>
+            </div>
+            <div class="results-row">
+                <span class="results-element">Typeline:</span>
+                <span class="results-element" id="typelineResult">45%</span>
+            </div>
+            <div class="results-row">
+                <span class="results-element">Rules Text:</span>
+                <span class="results-element" id="rulestextResult">45%</span>
+            </div>
+            <div class="results-row">
+                <span class="results-element">Total:</span>
+                <span class="results-element" id="totalResult">45%</span>
+            </div>
+            <button class="next-button" id="next-button" onclick="next();">Next</button>
+        </div>
+    </div>
+
   <script src="script.js"></script>
 </body>
 </html>

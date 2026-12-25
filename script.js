@@ -24,9 +24,12 @@ function createSeededRandom(seed) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 }
 
-async function loadDailyCard() {
+let todaysCards = [];
+let currentIndex;
+
+async function loadDailyCards() {
   const today = getTodayUTC();
-  document.getElementById("date-label").textContent = `Daily Challenge • ${today} (UTC)`;
+  document.getElementById("date-label").textContent = `Daily Challenge - ${today} (UTC)`;
   let randomHash = hashString(`1000cards-${today}`);
 
   const query = encodeURIComponent(
@@ -47,7 +50,6 @@ async function loadDailyCard() {
     }
 
     const pageCache = { 1: firstData.data };
-    const dailyCards = [];
 
     for (const globalIndex of chosenCardsIndices) {
         const pageNum = Math.floor(globalIndex/175) + 1;
@@ -60,19 +62,31 @@ async function loadDailyCard() {
             pageCache[pageNum] = pageData.data;
         }
 
-        dailyCards.push(pageCache[pageNum][indexOnPage]);
+        todaysCards.push(pageCache[pageNum][indexOnPage]);
     }
 
-    dailyCards.sort((a, b) => a.oracle_text.length - b.oracle_text.length);
-    dailyCards.forEach((card) => {
+    todaysCards.sort((a, b) => a.oracle_text.length - b.oracle_text.length);
+    todaysCards.forEach((card) => {
         console.log(card.name);
     })
+
+    currentIndex = 0;
+    updateCard();
 
   } catch (err) {
     document.getElementById("loading-text").textContent =
       "Failed to load card from Scryfall. Please refresh.";
     console.error(err);
   }
+}
+
+function updateCard() {
+    const card = todaysCards[currentIndex];
+    resetGuessFields();
+    currentCard = card;
+    renderCard(card);
+    switchInputsEnable(true);
+    document.getElementById("card-number").innerText = `${currentIndex + 1}/7`
 }
 
 function renderCard(card) {
@@ -84,4 +98,157 @@ function renderCard(card) {
     };
 }
 
-loadDailyCard();
+function resetGuessFields() {
+    document.getElementById("guess-name").value = "";
+    document.getElementById("guess-mana").value = "";
+    document.getElementById("guess-type").value = "";
+    document.getElementById("guess-oracle").value = "";
+    document.getElementById("resultsContainer").style.display = "none";
+}
+
+function readGuesses() {
+    return {
+        name: document.getElementById("guess-name").value.trim(),
+        mana: document.getElementById("guess-mana").value.trim(),
+        type: document.getElementById("guess-type").value.trim(),
+        oracle: document.getElementById("guess-oracle").value.trim(),
+    };
+}
+
+function switchInputsEnable(enabled) {
+    document.getElementById("guess-name").readOnly = !enabled;
+    document.getElementById("guess-mana").readOnly = !enabled;
+    document.getElementById("guess-type").readOnly = !enabled;
+    document.getElementById("guess-oracle").readOnly = !enabled;
+    document.getElementById("submit-button").disabled = !enabled;
+}
+
+function showResults(nameRes, manaRes, typeRes, rulesRes) {
+    document.getElementById("resultsContainer").style.display = "flex";
+    setResult(document.getElementById("nameResult"), nameRes);
+    setResult(document.getElementById("manaResult"), manaRes);
+    setResult(document.getElementById("typelineResult"), typeRes);
+    setResult(document.getElementById("rulestextResult"), rulesRes);
+    setResult(document.getElementById("totalResult"), (nameRes + manaRes + typeRes + rulesRes)/4);
+}
+
+function setResult(element, result) {
+    element.innerText = `${result}%`;
+    const hue = Math.round((result/100) * 120);
+    element.style.color = `hsl(${hue}, 80%, 45%)`;
+}
+
+function submitGuess() {
+    switchInputsEnable(false);
+    const img = document.getElementById("card-art");
+    img.src = todaysCards[currentIndex].image_uris.normal;
+    const guesses = readGuesses();
+    const nameResult = getStringSimilarity(guesses.name, todaysCards[currentIndex].name);
+    const manaResult = getManaCostSimilarity(guesses.mana, todaysCards[currentIndex].mana_cost);
+    const typeResult = getStringSimilarity(normalizeOracleText(guesses.type), normalizeOracleText(todaysCards[currentIndex].type_line));
+    const rulesResult = getStringSimilarity(normalizeOracleText(guesses.oracle, todaysCards[currentIndex].name), normalizeOracleText(todaysCards[currentIndex].oracle_text));
+    showResults(nameResult, manaResult, typeResult, rulesResult);
+}
+
+function next() {
+    if (currentIndex < 6) {
+        currentIndex++;
+        updateCard();
+    } else {
+
+    }
+}
+
+function normalizeOracleText(text, cardName) {
+    let clean = text.toLowerCase();
+
+    // Replace full card name with '~' so players aren't penalized for shorthand
+    if (cardName) {
+    const escapedName = cardName.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    clean = clean.replace(new RegExp(escapedName, 'g'), '~');
+    }
+
+    // Remove reminder text in parentheses, e.g. "(This creature can't be blocked...)"
+    clean = clean.replace(/\([^)]*\)/g, '');
+
+    // Remove curly braces around symbols like {T} -> t, {W} -> w
+    clean = clean.replace(/[{}]/g, '');
+
+    // Remove punctuation except '~' and numbers/letters, then collapse whitespace
+    clean = clean.replace(/[^a-z0-9~\s]/g, '');
+    clean = clean.replace(/\s+/g, ' ').trim();
+
+    return clean;
+}
+
+function parseManaSymbols(manaStr) {
+  if (!manaStr) return [];
+  let clean = manaStr.toLowerCase()
+  clean = clean.trim();
+
+  // If the user typed braces like "{2}{U}{R}" or "{W/U}", extract each "{...}" block
+  const bracedMatches = clean.match(/\{[^}]+\}/g);
+  if (bracedMatches) {
+    return bracedMatches.map((s) => s.replace(/[{}]/g, "")).sort();
+  }
+
+  // Otherwise split unbraced input (e.g., "10ug" -> ["10", "u", "g"], "w/u" -> ["w/u"])
+  const tokens = clean.match(/\d+|[wubrgcxyzps]\/[wubrgcxyzps]|[wubrgcxyzps]/g);
+  return tokens ? tokens.sort() : [];
+}
+
+function getManaCostSimilarity(guess, actualManaCost) {
+  const guessSymbols = parseManaSymbols(guess);
+  const actualSymbols = parseManaSymbols(actualManaCost);
+
+  // Handle 0-cost cards (like Ornithopter or lands with empty mana_cost)
+  if (guessSymbols.length === 0 && actualSymbols.length === 0) return 100;
+  if (guessSymbols.length === 0 || actualSymbols.length === 0) return 0;
+
+  // Count matching symbols (multiset intersection so {U}{U} vs {U} is 50%, not 100%)
+  const remaining = [...actualSymbols];
+  let matches = 0;
+
+  for (const sym of guessSymbols) {
+    const idx = remaining.indexOf(sym);
+    if (idx !== -1) {
+      matches++;
+      remaining.splice(idx, 1); // Remove matched symbol so duplicates aren't double-counted
+    }
+  }
+
+  const totalSymbols = Math.max(guessSymbols.length, actualSymbols.length);
+  return Math.round((matches / totalSymbols) * 100);
+}
+
+
+function getStringSimilarity(str1, str2) {
+    str1 = str1.toLowerCase();
+    str2 = str2.toLowerCase();
+    if (str1 === str2) return 100;
+    if (!str1 || !str2) return 0;
+
+    const matrix = Array.from({ length: str1.length + 1 }, () =>
+        new Array(str2.length + 1).fill(0)
+    );
+
+    for (let i = 0; i <= str1.length; i++) matrix[i][0] = i;
+    for (let j = 0; j <= str2.length; j++) matrix[0][j] = j;
+
+    for (let i = 1; i <= str1.length; i++) {
+    for (let j = 1; j <= str2.length; j++) {
+            const cost = str1[i - 1] === str2[j - 1] ? 0 : 1;
+            matrix[i][j] = Math.min(
+            matrix[i - 1][j] + 1,      // deletion
+            matrix[i][j - 1] + 1,      // insertion
+            matrix[i - 1][j - 1] + cost // substitution
+            );
+        }
+    }
+
+    const distance = matrix[str1.length][str2.length];
+    const maxLength = Math.max(str1.length, str2.length);
+    return Math.round(((maxLength - distance) / maxLength) * 100);
+}
+
+loadDailyCards();
