@@ -30,7 +30,7 @@ async function loadDailyCard() {
   let randomHash = hashString(`1000cards-${today}`);
 
   const query = encodeURIComponent(
-    "(edhrec<3000 edhrec>100 layout:normal) and ((t:land otag:utility-land) or (-t:land))"
+    "(edhrec<2500 edhrec>100 layout:normal game:paper) and ((t:land otag:utility-land) or (-t:land))"
   );
   const urlStart = "https://api.scryfall.com/cards/search?q=";
 
@@ -67,7 +67,7 @@ async function loadDailyCard() {
     dailyCards.forEach((card) => {
         console.log(card.name);
     })
-    
+
   } catch (err) {
     document.getElementById("loading-text").textContent =
       "Failed to load card from Scryfall. Please refresh.";
