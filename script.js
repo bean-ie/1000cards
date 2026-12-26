@@ -69,9 +69,6 @@ async function loadDailyCards() {
     }
 
     todaysCards.sort((a, b) => a.oracle_text.length - b.oracle_text.length);
-    todaysCards.forEach((card) => {
-        console.log(card.name);
-    })
 
     currentIndex = 0;
 
@@ -189,7 +186,7 @@ function submitGuess() {
     const nameResult = getStringSimilarity(guesses.name, currentCard.name);
     const manaResult = getManaCostSimilarity(guesses.mana, currentCard.mana_cost);
     const typeResult = getStringSimilarity(normalizeOracleText(guesses.type), normalizeOracleText(currentCard.type_line));
-    const rulesResult = getStringSimilarity(normalizeOracleText(guesses.oracle, currentCard.name), normalizeOracleText(currentCard.oracle_text));
+    const rulesResult = getStringSimilarity(normalizeOracleText(guesses.oracle, currentCard.name), normalizeOracleText(currentCard.oracle_text, currentCard.name));
     showResults(nameResult, manaResult, typeResult, rulesResult);
     if (gamemode == "daily") {
         const totalScore = Math.round((nameResult + manaResult + typeResult + rulesResult) / 4);
@@ -198,6 +195,7 @@ function submitGuess() {
     
         if (state.roundTotals.length === currentIndex) {
             state.roundTotals.push(totalScore);
+            state.roundResults.push([nameResult, manaResult, typeResult, rulesResult]);
             saveDailyState(state);
         }
     }
@@ -225,6 +223,7 @@ function getDailyState(today) {
         return {
             date: today,
             roundTotals: [],
+            roundResults: [],
         };
     }
 }
@@ -331,6 +330,7 @@ function showFinalScore() {
 }
 
 function getScoreEmoji(percentage) {
+    if (percentage == 100) return "🟦";
     if (percentage >= 75) return "🟩";
     if (percentage >= 50) return "🟨";
     if (percentage >= 25) return "🟧";
@@ -342,15 +342,25 @@ function buildShareableText(state) {
         state.roundTotals.reduce((sum, val) => sum + val, 0) / state.roundTotals.length
     );
 
-    const lines = state.roundTotals.map( 
+    /*const lines = state.roundTotals.map( 
         (percentage, index) => `Card #${index+1}: ${getScoreEmoji(percentage)} ${percentage}%`
-    );
+    );*/
+
+    let lines = [];
+
+    for (i = 0; i < 7; i++) {
+        const nameResult = getScoreEmoji(state.roundResults[i][0]);
+        const manaResult = getScoreEmoji(state.roundResults[i][1]);
+        const typeResult = getScoreEmoji(state.roundResults[i][2]);
+        const oracleResult = getScoreEmoji(state.roundResults[i][3]);
+        lines.push(`Card #${i+1}: ${nameResult} ${manaResult} ${typeResult} ${oracleResult} Total: ${state.roundTotals[i]}% ${getScoreEmoji(state.roundTotals[i])}`);
+    }
 
     return [
-        `1000 Cards • ${state.date}`,
-        "",
+        `1000 Cards - ${state.date}`,
+        "https://bean-ie.github.io/1000cards/",
+        "Name, Mana, Type, Oracle",
         ...lines,
-        "",
         `Final Score: ${getScoreEmoji(averageScore)} ${averageScore}%`,
     ].join("\n");
 }
