@@ -165,7 +165,8 @@ function showResults(nameRes, manaRes, typeRes, rulesRes) {
 
 function setResult(element, result) {
     element.innerText = `${result}%`;
-    const hue = Math.round((result/100) * 120);
+    let hue = Math.round((result/100) * 120);
+    if (result == 100) hue = 200;
     element.style.color = `hsl(${hue}, 80%, 45%)`;
 }
 
