@@ -32,6 +32,7 @@ function createSeededRandom(seed) {
 let todaysCards = [];
 let currentIndex;
 let currentRandomCard;
+let nextRandomCard;
 
 async function loadDailyCards() {
   const today = getTodayUTC();
@@ -95,7 +96,7 @@ async function getRandomCard() {
 
         const res = await fetch(`${urlStart}${query}`, { headers: SCRYFALL_HEADERS });
         const data = await res.json();
-        currentRandomCard = data;
+        nextRandomCard = data;
 
     } catch (err) {
         document.getElementById("loading-text").textContent =
@@ -111,6 +112,7 @@ function updateCard() {
         document.getElementById("card-number").innerText = `${currentIndex + 1}/7`
     } else if (gamemode == "infinite") {
         document.getElementById("card-number").style.display = "none";
+        currentRandomCard = nextRandomCard;
         card = currentRandomCard;
     }
     resetGuessFields();
@@ -322,6 +324,32 @@ function getStringSimilarity(str1, str2) {
     const distance = matrix[str1.length][str2.length];
     const maxLength = Math.max(str1.length, str2.length);
     return Math.round(((maxLength - distance) / maxLength) * 100);
+}
+
+function showOracle() {
+    const oracleModal = document.getElementById("oraclemodal")
+    oracleModal.style.display = "block";
+    document.getElementById("close").onclick = function() {
+        oracleModal.style.display = "none";
+    };
+    window.onclick = function(event) {
+        if (event.target == oracleModal) {
+            oracleModal.style.display = "none";
+        }
+    };
+
+    let card;
+    if (gamemode == "daily") {
+        card = todaysCards[currentIndex];
+    } else if (gamemode == "infinite") {
+        card = currentRandomCard;
+    }
+
+    document.getElementById("actual-oracle-text").innerText = normalizeOracleText(card.oracle_text, card.name);
+
+    const guessOracleText = document.getElementById("guess-oracle-text")
+    const enteredOracleText = document.getElementById("guess-oracle").value.trim();
+    guessOracleText.innerText = normalizeOracleText(enteredOracleText, card.name);
 }
 
 function showFinalScore() {
