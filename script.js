@@ -257,8 +257,7 @@ function normalizeOracleText(text, cardName) {
     clean = clean.replace(/[{}]/g, '');
 
     // Remove punctuation except '~' and numbers/letters, then collapse whitespace
-    clean = clean.replace(/[^a-z0-9~\-+\s]/g, '');
-    clean = clean.replace(/\s+/g, ' ').trim();
+    clean = clean.replace(/[^a-z0-9~\-+\s]/g, '').trim();
 
     return clean;
 }
