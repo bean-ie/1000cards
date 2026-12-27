@@ -190,7 +190,7 @@ function submitGuess() {
         currentCard = currentRandomCard;
         getRandomCard();
     }
-    const nameResult = getStringSimilarity(guesses.name, currentCard.name);
+    const nameResult = getStringSimilarity(normalizeOracleText(guesses.name), normalizeOracleText(currentCard.name));
     const manaResult = getManaCostSimilarity(guesses.mana, currentCard.mana_cost);
     const typeResult = getStringSimilarity(normalizeOracleText(guesses.type), normalizeOracleText(currentCard.type_line));
     const rulesResult = getStringSimilarity(normalizeOracleText(guesses.oracle, currentCard.name), normalizeOracleText(currentCard.oracle_text, currentCard.name));
