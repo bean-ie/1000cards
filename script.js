@@ -382,7 +382,7 @@ function buildShareableText(state) {
         const manaResult = getScoreEmoji(state.roundResults[i][1]);
         const typeResult = getScoreEmoji(state.roundResults[i][2]);
         const oracleResult = getScoreEmoji(state.roundResults[i][3]);
-        lines.push(`Card #${i+1}: ${nameResult} ${manaResult} ${typeResult} ${oracleResult} Total: ${state.roundTotals[i]}% ${getScoreEmoji(state.roundTotals[i])}`);
+        lines.push(`${nameResult} ${manaResult} ${typeResult} ${oracleResult} Total: ${getScoreEmoji(state.roundTotals[i])} ${state.roundTotals[i]}%`);
     }
 
     return [
