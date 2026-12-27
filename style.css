@@ -80,9 +80,10 @@ body {
     border: 1px solid rgba(0,0,0,0.25);
     border-top: 3px solid black;
     border-bottom: 3px solid black;
-    width: 50%;
+    width: 1125px;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    flex-wrap: wrap;
     gap: 0.5rem;
 }
 
@@ -91,6 +92,66 @@ body {
     font-family: inherit;
     font-size: 1.5rem;
     color: var(--text)
+}
+
+.finalmodal-row {
+    display: flex;
+    align-items: stretch;
+    gap: 1rem;
+    width: 275px;
+    background-color: #f5f6fa;
+    border-radius: 6px;
+}
+
+.finalmodal-image {
+    width: 150px;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+.finalmodal-results {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex: 1;
+}
+
+.finalmodal-results-text {
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 1.1rem;
+}
+
+.finalmodal-results-final-text {
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 1.5rem;
+}
+
+.finalmodal-results-text-percentage {
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 1.1rem;
+}
+
+.finalmodal-buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 275px;
+    background-color: #f5f6fa;
+    border-radius: 6px;
 }
 
 .oraclemodal {
@@ -261,7 +322,8 @@ textarea:focus {
     color: var(--whitetext);
     border-radius: 6px;
     border: 1px solid #30363d;
-    padding: 10px 50px;
+    width: 250px;
+    height: 60px;
     cursor: pointer;
     font-family: inherit;
     align-self: center;
@@ -285,7 +347,8 @@ textarea:focus {
     color: var(--whitetext);
     border-radius: 6px;
     border: 1px solid #30363d;
-    padding: 10px 50px;
+    width: 250px;
+    height: 60px;
     cursor: pointer;
     font-family: inherit;
     align-self: center;

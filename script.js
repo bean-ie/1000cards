@@ -165,9 +165,13 @@ function showResults(nameRes, manaRes, typeRes, rulesRes) {
 
 function setResult(element, result) {
     element.innerText = `${result}%`;
+    element.style.color = getResultColor(result);
+}
+
+function getResultColor(result) {
     let hue = Math.round((result/100) * 120);
     if (result == 100) hue = 200;
-    element.style.color = `hsl(${hue}, 80%, 45%)`;
+    return `hsl(${hue}, 80%, 45%)`;
 }
 
 function submitGuess() {
@@ -355,7 +359,27 @@ function showOracle() {
 
 function showFinalScore() {
     document.getElementById("finalmodal").style.display = "block";
-    document.getElementById("finalmodal-text").innerText = buildShareableText(getDailyState(getTodayUTC()));
+    const today = getTodayUTC();
+    const todayState = getDailyState(today);
+    const averageScore = Math.round(
+        todayState.roundTotals.reduce((sum, val) => sum + val, 0) / todayState.roundTotals.length
+    );
+    for (i = 0; i < 7; i++) {
+        document.getElementById(`finalmodal-image-${i}`).src = todaysCards[i].image_uris.normal;
+
+        document.getElementById(`finalmodal-results-name-${i}`).innerText = `${todayState.roundResults[i][0]}%`;
+        document.getElementById(`finalmodal-results-name-${i}`).style.color = getResultColor(todayState.roundResults[i][0]);
+        document.getElementById(`finalmodal-results-mana-${i}`).innerText = `${todayState.roundResults[i][1]}%`;
+        document.getElementById(`finalmodal-results-mana-${i}`).style.color = getResultColor(todayState.roundResults[i][1]);
+        document.getElementById(`finalmodal-results-type-${i}`).innerText = `${todayState.roundResults[i][2]}%`;
+        document.getElementById(`finalmodal-results-type-${i}`).style.color = getResultColor(todayState.roundResults[i][2]);
+        document.getElementById(`finalmodal-results-oracle-${i}`).innerText = `${todayState.roundResults[i][3]}%`;
+        document.getElementById(`finalmodal-results-oracle-${i}`).style.color = getResultColor(todayState.roundResults[i][2]);
+        document.getElementById(`finalmodal-results-total-${i}`).innerText = `${todayState.roundTotals[i]}%`;
+        document.getElementById(`finalmodal-results-total-${i}`).style.color = getResultColor(todayState.roundTotals[i]);
+    }
+    document.getElementById("finalmodal-results-final").innerText = `${averageScore}%`;
+    document.getElementById("finalmodal-results-final").style.color = getResultColor(averageScore);
 }
 
 function getScoreEmoji(percentage) {
