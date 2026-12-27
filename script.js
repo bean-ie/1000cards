@@ -248,6 +248,8 @@ function normalizeOracleText(text, cardName) {
     clean = clean.replace(new RegExp(escapedName, 'g'), '~');
     }
 
+    clean = clean.replace(/\bthis\s+\w+\b/g, '~');
+
     // Remove reminder text in parentheses, e.g. "(This creature can't be blocked...)"
     clean = clean.replace(/\([^)]*\)/g, '');
 
