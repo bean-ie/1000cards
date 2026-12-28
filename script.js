@@ -192,7 +192,7 @@ function submitGuess() {
     }
     const nameResult = getStringSimilarity(normalizeOracleText(guesses.name), normalizeOracleText(currentCard.name));
     const manaResult = getManaCostSimilarity(guesses.mana, currentCard.mana_cost);
-    const typeResult = getStringSimilarity(normalizeOracleText(guesses.type), normalizeOracleText(currentCard.type_line));
+    const typeResult = getStringSimilarity(normalizeTypeline(guesses.type), normalizeTypeline(currentCard.type_line));
     const rulesResult = getStringSimilarity(normalizeOracleText(guesses.oracle, currentCard.name), normalizeOracleText(currentCard.oracle_text, currentCard.name));
     showResults(nameResult, manaResult, typeResult, rulesResult);
     if (gamemode == "daily") {
@@ -259,6 +259,12 @@ function normalizeOracleText(text, cardName) {
     // Remove punctuation except '~' and numbers/letters, then collapse whitespace
     clean = clean.replace(/[^a-z0-9~\-+\s]/g, '').trim();
 
+    return clean;
+}
+
+function normalizeTypeline(text) {
+    let clean = text.toLowerCase();
+    clean = clean.replace(/[^a-z0-9]/g, '').trim();
     return clean;
 }
 
