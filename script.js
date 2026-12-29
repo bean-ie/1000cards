@@ -234,6 +234,8 @@ function normalizeOracleText(text, cardName) {
     // Remove curly braces around symbols like {T} -> t, {W} -> w
     clean = clean.replace(/[{}]/g, '');
 
+    clean = clean.replace(/ +(?=\r?\n)/g, '');
+
     // Remove punctuation except '~' and numbers/letters, then collapse whitespace
     clean = clean.replace(/[^a-z0-9~\-+\s]/g, '').trim();
 
