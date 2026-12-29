@@ -396,8 +396,6 @@ h1 {
 .art-wrapper {
     width: 400px;
     flex-shrink: 1;
-    background: #0d1117;
-    border-radius: 8px;
     overflow: hidden;
     display: flex;
     align-self: center;
