@@ -381,7 +381,7 @@ function showFinalScore() {
         document.getElementById(`finalmodal-results-type-${i}`).innerText = `${todayState.roundResults[i][2]}%`;
         document.getElementById(`finalmodal-results-type-${i}`).style.color = getResultColor(todayState.roundResults[i][2]);
         document.getElementById(`finalmodal-results-oracle-${i}`).innerText = `${todayState.roundResults[i][3]}%`;
-        document.getElementById(`finalmodal-results-oracle-${i}`).style.color = getResultColor(todayState.roundResults[i][2]);
+        document.getElementById(`finalmodal-results-oracle-${i}`).style.color = getResultColor(todayState.roundResults[i][3]);
         document.getElementById(`finalmodal-results-total-${i}`).innerText = `${todayState.roundTotals[i]}%`;
         document.getElementById(`finalmodal-results-total-${i}`).style.color = getResultColor(todayState.roundTotals[i]);
     }
