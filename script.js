@@ -29,6 +29,7 @@ function createSeededRandom(seed) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 }
 
+let cardPool;
 let todaysCards = [];
 let currentIndex;
 let currentRandomCard;
@@ -39,35 +40,22 @@ async function loadDailyCards() {
   document.getElementById("date-label").textContent = `Daily Challenge - ${today} (UTC)`;
   let randomHash = hashString(`1000cards-${today}`);
 
-  const urlStart = "https://api.scryfall.com/cards/search?q=";
-
   try {
     
-    const firstRes = await fetch(`${urlStart}${query}&page=1`, { headers: SCRYFALL_HEADERS });
-    const firstData = await firstRes.json();
-    const totalCards = firstData.total_cards;
-
-    const chosenCardsIndices = new Set();
-    let offset = 0;
-    while (chosenCardsIndices.size < 7) {
-        chosenCardsIndices.add(Math.floor(createSeededRandom(randomHash + ++offset) * totalCards));
+    const response = await fetch('./pool.json');
+    
+    if (!response.ok) {
+      throw new Error(`HTTP error! Status: ${response.status}`);
     }
 
-    const pageCache = { 1: firstData.data };
+    cardPool = await response.json();
 
-    for (const globalIndex of chosenCardsIndices) {
-        const pageNum = Math.floor(globalIndex/175) + 1;
-        const indexOnPage = globalIndex % 175;
-
-        if (!pageCache[pageNum]) {
-            await delay(100);
-            const pageRes = await fetch(`${urlStart}${query}&page=${pageNum}`, { headers: SCRYFALL_HEADERS });
-            const pageData = await pageRes.json();
-            pageCache[pageNum] = pageData.data;
-        }
-
-        todaysCards.push(pageCache[pageNum][indexOnPage]);
+    for (let i = 0; i < 7; i++) {
+      const randomIndex = i + Math.floor(createSeededRandom(randomHash) * (cardPool.length - i));
+      [cardPool[i], cardPool[randomIndex]] = [cardPool[randomIndex], cardPool[i]];
     }
+
+    todaysCards = cardPool.slice(0, 7);
 
     todaysCards.sort((a, b) => a.oracle_text.length - b.oracle_text.length);
 
@@ -83,24 +71,15 @@ async function loadDailyCards() {
     updateCard();
 
   } catch (err) {
-        document.getElementById("loading-text").textContent =
-            "Failed to load card from Scryfall. Please refresh.";
         console.error(err);
   }
 }
 
 async function getRandomCard() {
-    const urlStart = "https://api.scryfall.com/cards/random?q=";
 
     try {
-
-        const res = await fetch(`${urlStart}${query}`, { headers: SCRYFALL_HEADERS });
-        const data = await res.json();
-        nextRandomCard = data;
-
+        nextRandomCard = cardPool[Math.floor(Math.random() * cardPool.length)];
     } catch (err) {
-        document.getElementById("loading-text").textContent =
-            "Failed to load card from Scryfall. Please refresh.";
         console.error(err);
     }
 }
@@ -124,7 +103,6 @@ function renderCard(card) {
     const img = document.getElementById("card-art");
     img.src = card.image_uris.art_crop;
     img.onload = () => {
-        document.getElementById("loading-text").style.display = "none";
         img.style.display = "block";
     };
 }
