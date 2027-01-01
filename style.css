@@ -61,7 +61,7 @@ body {
 .finalmodal {
     display: none;
     position: fixed;
-    z-index: 1;
+    z-index: 10000;
     padding-top: 100px;
     left: 0;
     top: 0;
@@ -157,7 +157,7 @@ body {
 .oraclemodal {
     display: none;
     position: fixed;
-    z-index: 1;
+    z-index: 10000;
     padding-top: 100px;
     left: 0;
     top: 0;
@@ -224,6 +224,9 @@ body {
     border-top: 3px solid black;
     border-bottom: 3px solid black;
     align-self: center;
+    position: relative;
+    z-index: 1;
+    margin-left: -16px; 
 }
 
 .results-container {
@@ -386,6 +389,13 @@ h1 {
     text-align: center;
 }
 
+.guess-form hr {
+    border: none;
+    border-top: 1px solid #e4e4e7;
+    width: auto;
+    margin: 0 -1.5rem;
+}
+
 .subtitle {
     text-align: center;
     color: var(--muted);
@@ -402,6 +412,10 @@ h1 {
     align-items: center;
     justify-content: center;
     margin-bottom: 1rem;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.35);
+    border-radius: 15px;
 }
 
 .art-wrapper img {
