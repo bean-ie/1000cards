@@ -21398,5 +21398,855 @@
       "normal": "https://cards.scryfall.io/normal/front/1/d/1d7a1357-debd-49b0-9fd5-560d5b3f589e.jpg?1783943199",
       "art_crop": "https://cards.scryfall.io/art_crop/front/1/d/1d7a1357-debd-49b0-9fd5-560d5b3f589e.jpg?1783943199"
     }
+  },
+  {
+    "name": "Aarakocra Sneak",
+    "mana_cost": "{3}{U}",
+    "type_line": "Creature — Bird Rogue",
+    "oracle_text": "Flying\nWhen this creature enters, you take the initiative.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/2/a/2a83882c-3e03-4e85-aaac-97fa1d08a772.jpg?1783922797",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/a/2a83882c-3e03-4e85-aaac-97fa1d08a772.jpg?1783922797"
+    }
+  },
+  {
+    "name": "Abuelo's Awakening",
+    "mana_cost": "{X}{3}{W}",
+    "type_line": "Sorcery",
+    "oracle_text": "Return target artifact or non-Aura enchantment card from your graveyard to the battlefield with X additional +1/+1 counters on it. It's a 1/1 Spirit creature with flying in addition to its other types.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/f/9/f93b725e-2b9c-4830-ac54-b2562afe09bb.jpg?1783913817",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/9/f93b725e-2b9c-4830-ac54-b2562afe09bb.jpg?1783913817"
+    }
+  },
+  {
+    "name": "All That Glitters",
+    "mana_cost": "{1}{W}",
+    "type_line": "Enchantment — Aura",
+    "oracle_text": "Enchant creature\nEnchanted creature gets +1/+1 for each artifact and/or enchantment you control.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/d/9/d9713032-2956-4564-b5f5-2dd16245a4e6.jpg?1783932680",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/9/d9713032-2956-4564-b5f5-2dd16245a4e6.jpg?1783932680"
+    }
+  },
+  {
+    "name": "Ancestral Recall",
+    "mana_cost": "{U}",
+    "type_line": "Instant",
+    "oracle_text": "Target player draws three cards.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/7/0/70e7ddf2-5604-41e7-bb9d-ddd03d3e9d0b.jpg?1783948708",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/7/0/70e7ddf2-5604-41e7-bb9d-ddd03d3e9d0b.jpg?1783948708"
+    }
+  },
+  {
+    "name": "Arcum's Astrolabe",
+    "mana_cost": "{S}",
+    "type_line": "Snow Artifact",
+    "oracle_text": "({S} can be paid with one mana from a snow source.)\nWhen this artifact enters, draw a card.\n{1}, {T}: Add one mana of any color.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/c/2/c2462fdf-a594-47d0-8e10-b55901e350d9.jpg?1783933075",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/c/2/c2462fdf-a594-47d0-8e10-b55901e350d9.jpg?1783933075"
+    }
+  },
+  {
+    "name": "Atog",
+    "mana_cost": "{1}{R}",
+    "type_line": "Creature — Atog",
+    "oracle_text": "Sacrifice an artifact: This creature gets +2/+2 until end of turn.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/2/2/2249fc40-4412-48fd-800a-7ea3678aee3f.jpg?1783948369",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/2/2249fc40-4412-48fd-800a-7ea3678aee3f.jpg?1783948369"
+    }
+  },
+  {
+    "name": "Balance",
+    "mana_cost": "{1}{W}",
+    "type_line": "Sorcery",
+    "oracle_text": "Each player chooses a number of lands they control equal to the number of lands controlled by the player who controls the fewest, then sacrifices the rest. Players discard cards and sacrifice creatures the same way.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/6/f/6f9ea46a-411f-40ce-a873-a905180093f4.jpg?1783948717",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/f/6f9ea46a-411f-40ce-a873-a905180093f4.jpg?1783948717"
+    }
+  },
+  {
+    "name": "Bazaar of Baghdad",
+    "mana_cost": "",
+    "type_line": "Land",
+    "oracle_text": "{T}: Draw two cards, then discard three cards.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/f/f/ff37b863-f8c4-4584-8cc2-ac0e096e583f.jpg?1783948377",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/f/ff37b863-f8c4-4584-8cc2-ac0e096e583f.jpg?1783948377"
+    }
+  },
+  {
+    "name": "Black Lotus",
+    "mana_cost": "{0}",
+    "type_line": "Artifact",
+    "oracle_text": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669"
+    }
+  },
+  {
+    "name": "Blazing Shoal",
+    "mana_cost": "{X}{R}{R}",
+    "type_line": "Instant — Arcane",
+    "oracle_text": "You may exile a red card with mana value X from your hand rather than pay this spell's mana cost.\nTarget creature gets +X/+0 until end of turn.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/8/b/8b915daa-d239-4460-bd6b-e1327fdf7f51.jpg?1783944191",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/b/8b915daa-d239-4460-bd6b-e1327fdf7f51.jpg?1783944191"
+    }
+  },
+  {
+    "name": "Channel",
+    "mana_cost": "{G}{G}",
+    "type_line": "Sorcery",
+    "oracle_text": "Until end of turn, any time you could activate a mana ability, you may pay 1 life. If you do, add {C}.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/c/1/c1862c47-71cc-45a3-8805-a5ddc62e55ea.jpg?1783948678",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/c/1/c1862c47-71cc-45a3-8805-a5ddc62e55ea.jpg?1783948678"
+    }
+  },
+  {
+    "name": "Chatterstorm",
+    "mana_cost": "{1}{G}",
+    "type_line": "Sorcery",
+    "oracle_text": "Create a 1/1 green Squirrel creature token.\nStorm (When you cast this spell, copy it for each spell cast before it this turn.)",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/c/4c1b91d8-39c4-4ab1-996b-2a5a78243fd4.jpg?1783926728",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/c/4c1b91d8-39c4-4ab1-996b-2a5a78243fd4.jpg?1783926728"
+    }
+  },
+  {
+    "name": "Cranial Plating",
+    "mana_cost": "{2}",
+    "type_line": "Artifact — Equipment",
+    "oracle_text": "Equipped creature gets +1/+0 for each artifact you control.\n{B}{B}: Attach this Equipment to target creature you control.\nEquip {1}",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/0/90ea95d0-9f95-462b-a080-22a5da7b2e97.jpg?1783944384",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/0/90ea95d0-9f95-462b-a080-22a5da7b2e97.jpg?1783944384"
+    }
+  },
+  {
+    "name": "Cranial Ram",
+    "mana_cost": "{B}{R}",
+    "type_line": "Artifact — Equipment",
+    "oracle_text": "Living weapon (When this Equipment enters, create a 0/0 black Phyrexian Germ creature token, then attach this to it.)\nEquipped creature gets +X/+1, where X is the number of artifacts you control.\nEquip {2}",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/6/2/62993aa2-4804-43cc-910a-c51e794f8508.jpg?1783911253",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/2/62993aa2-4804-43cc-910a-c51e794f8508.jpg?1783911253"
+    }
+  },
+  {
+    "name": "Dig Through Time",
+    "mana_cost": "{6}{U}{U}",
+    "type_line": "Instant",
+    "oracle_text": "Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\nLook at the top seven cards of your library. Put two of them into your hand and the rest on the bottom of your library in any order.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/5/c/5c18c2d8-995c-4736-bdef-464abcd1d31a.jpg?1783939089",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/c/5c18c2d8-995c-4736-bdef-464abcd1d31a.jpg?1783939089"
+    }
+  },
+  {
+    "name": "Disciple of the Vault",
+    "mana_cost": "{B}",
+    "type_line": "Creature — Human Cleric",
+    "oracle_text": "Whenever an artifact is put into a graveyard from the battlefield, you may have target opponent lose 1 life.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/6/4/644359dc-3c4c-4291-876d-7390dc466877.jpg?1783944548",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/4/644359dc-3c4c-4291-876d-7390dc466877.jpg?1783944548"
+    }
+  },
+  {
+    "name": "Dreadhorde Arcanist",
+    "mana_cost": "{1}{R}",
+    "type_line": "Creature — Zombie Wizard",
+    "oracle_text": "Trample\nWhenever this creature attacks, you may cast target instant or sorcery card with mana value less than or equal to this creature's power from your graveyard without paying its mana cost. If that spell would be put into your graveyard, exile it instead.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/f/d/fd97b3cf-924e-4f77-bb82-0bf19592389f.jpg?1783933429",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/d/fd97b3cf-924e-4f77-bb82-0bf19592389f.jpg?1783933429"
+    }
+  },
+  {
+    "name": "Fall from Favor",
+    "mana_cost": "{2}{U}",
+    "type_line": "Enchantment — Aura",
+    "oracle_text": "Enchant creature\nWhen this Aura enters, tap enchanted creature and you become the monarch.\nEnchanted creature doesn't untap during its controller's untap step unless that player is the monarch.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/e/7/e709a18f-b99d-4fa1-ae5c-7f22abd02c0a.jpg?1783928863",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/7/e709a18f-b99d-4fa1-ae5c-7f22abd02c0a.jpg?1783928863"
+    }
+  },
+  {
+    "name": "Fastbond",
+    "mana_cost": "{G}",
+    "type_line": "Enchantment",
+    "oracle_text": "You may play any number of lands on each of your turns.\nWhenever you play a land, if it wasn't the first land you played this turn, this enchantment deals 1 damage to you.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/a/5/a575a9af-e1de-4a1d-91d8-440585377e4f.jpg?1783948678",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/a/5/a575a9af-e1de-4a1d-91d8-440585377e4f.jpg?1783948678"
+    }
+  },
+  {
+    "name": "Felidar Guardian",
+    "mana_cost": "{3}{W}",
+    "type_line": "Creature — Cat Beast",
+    "oracle_text": "When this creature enters, you may exile another target permanent you control, then return that card to the battlefield under its owner's control.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/4/44bdbed8-5d21-4bf5-8a32-9623b1139c85.jpg?1783936780",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/4/44bdbed8-5d21-4bf5-8a32-9623b1139c85.jpg?1783936780"
+    }
+  },
+  {
+    "name": "Field of the Dead",
+    "mana_cost": "",
+    "type_line": "Land",
+    "oracle_text": "This land enters tapped.\n{T}: Add {C}.\nWhenever this land or another land you control enters, if you control seven or more lands with different names, create a 2/2 black Zombie creature token.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/7/470ca3f4-29aa-4c4c-8ff2-8cdd70c69943.jpg?1797251270",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/7/470ca3f4-29aa-4c4c-8ff2-8cdd70c69943.jpg?1797251270"
+    }
+  },
+  {
+    "name": "Flash",
+    "mana_cost": "{1}{U}",
+    "type_line": "Instant",
+    "oracle_text": "You may put a creature card from your hand onto the battlefield. If you do, sacrifice it unless you pay its mana cost reduced by {2}.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/6/3/63af3c26-5b1f-46f6-9aa2-036c615bf5ea.jpg?1783947110",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/3/63af3c26-5b1f-46f6-9aa2-036c615bf5ea.jpg?1783947110"
+    }
+  },
+  {
+    "name": "Galvanic Relay",
+    "mana_cost": "{2}{R}",
+    "type_line": "Sorcery",
+    "oracle_text": "Exile the top card of your library. During your next turn, you may play that card.\nStorm (When you cast this spell, copy it for each spell cast before it this turn.)",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/0/6/06373318-e548-4664-b227-17e3b6fd0a88.jpg?1783926844",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/0/6/06373318-e548-4664-b227-17e3b6fd0a88.jpg?1783926844"
+    }
+  },
+  {
+    "name": "Geological Appraiser",
+    "mana_cost": "{2}{R}{R}",
+    "type_line": "Creature — Human Artificer",
+    "oracle_text": "When this creature enters, if you cast it, discover 3. (Exile cards from the top of your library until you exile a nonland card with mana value 3 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/7/f/7f9c1a82-695b-4df2-8e51-2d71a62e7baf.jpg?1783913759",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/7/f/7f9c1a82-695b-4df2-8e51-2d71a62e7baf.jpg?1783913759"
+    }
+  },
+  {
+    "name": "Glimpse of Nature",
+    "mana_cost": "{G}",
+    "type_line": "Sorcery",
+    "oracle_text": "Whenever you cast a creature spell this turn, draw a card.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/1/d/1ddcd76b-a7a1-4ae6-bf4a-f929c6574bdc.jpg?1783944290",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/1/d/1ddcd76b-a7a1-4ae6-bf4a-f929c6574bdc.jpg?1783944290"
+    }
+  },
+  {
+    "name": "Goblin Recruiter",
+    "mana_cost": "{1}{R}",
+    "type_line": "Creature — Goblin",
+    "oracle_text": "When this creature enters, search your library for any number of Goblin cards, reveal them, then shuffle and put those cards on top in any order.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/6/e/6ee791d5-1d48-40e8-b65f-b6aa889f3467.jpg?1783946989",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/e/6ee791d5-1d48-40e8-b65f-b6aa889f3467.jpg?1783946989"
+    }
+  },
+  {
+    "name": "Grief",
+    "mana_cost": "{2}{B}{B}",
+    "type_line": "Creature — Elemental Incarnation",
+    "oracle_text": "Menace\nWhen this creature enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.\nEvoke—Exile a black card from your hand.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/e/6/e6befbc4-1320-4f26-bd9f-b1814fedda10.jpg?1783926861",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/6/e6befbc4-1320-4f26-bd9f-b1814fedda10.jpg?1783926861"
+    }
+  },
+  {
+    "name": "Heartfire Hero",
+    "mana_cost": "{R}",
+    "type_line": "Creature — Mouse Soldier",
+    "oracle_text": "Valiant — Whenever this creature becomes the target of a spell or ability you control for the first time each turn, put a +1/+1 counter on it.\nWhen this creature dies, it deals damage equal to its power to each opponent.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/8/48ace959-66b2-40c8-9bff-fd7ed9c99a82.jpg?1783910820",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/8/48ace959-66b2-40c8-9bff-fd7ed9c99a82.jpg?1783910820"
+    }
+  },
+  {
+    "name": "High Tide",
+    "mana_cost": "{U}",
+    "type_line": "Instant",
+    "oracle_text": "Until end of turn, whenever a player taps an Island for mana, that player adds an additional {U}.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/6/4686bbb9-517f-4cce-aa7a-5db41e22c02b.jpg?1783947913",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/6/4686bbb9-517f-4cce-aa7a-5db41e22c02b.jpg?1783947913"
+    }
+  },
+  {
+    "name": "Hypergenesis",
+    "mana_cost": "",
+    "type_line": "Sorcery",
+    "oracle_text": "Suspend 3—{1}{G}{G}\nStarting with you, each player may put an artifact, creature, enchantment, or land card from their hand onto the battlefield. Repeat this process until no one puts a card onto the battlefield.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/d/a/da4d6969-e579-4b28-a76b-5a99c7488f15.jpg?1783943211",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/a/da4d6969-e579-4b28-a76b-5a99c7488f15.jpg?1783943211"
+    }
+  },
+  {
+    "name": "Inverter of Truth",
+    "mana_cost": "{2}{B}{B}",
+    "type_line": "Creature — Eldrazi",
+    "oracle_text": "Devoid (This card has no color.)\nFlying\nWhen this creature enters, exile all cards from your library face down, then shuffle all cards from your graveyard into your library.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/8/8/88c9d8c5-333b-4281-b923-b4a060927bbc.jpg?1783937915",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/8/88c9d8c5-333b-4281-b923-b4a060927bbc.jpg?1783937915"
+    }
+  },
+  {
+    "name": "Invigorate",
+    "mana_cost": "{2}{G}",
+    "type_line": "Instant",
+    "oracle_text": "If you control a Forest, rather than pay this spell's mana cost, you may have an opponent gain 3 life.\nTarget creature gets +4/+4 until end of turn.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/0/406b343c-90b5-4a4d-91c3-2fddcc9a0e05.jpg?1783945923",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/0/406b343c-90b5-4a4d-91c3-2fddcc9a0e05.jpg?1783945923"
+    }
+  },
+  {
+    "name": "Jegantha, the Wellspring",
+    "mana_cost": "{4}{R/G}",
+    "type_line": "Legendary Creature — Elemental Elk",
+    "oracle_text": "Companion — No card in your starting deck has more than one of the same mana symbol in its mana cost. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)\n{T}: Add {W}{U}{B}{R}{G}. This mana can't be spent to pay generic mana costs.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/1/d/1d52e527-3835-4350-8c01-0f2d5d623b9c.jpg?1783931011",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/1/d/1d52e527-3835-4350-8c01-0f2d5d623b9c.jpg?1783931011"
+    }
+  },
+  {
+    "name": "Kethis, the Hidden Hand",
+    "mana_cost": "{W}{B}{G}",
+    "type_line": "Legendary Creature — Elf Advisor",
+    "oracle_text": "Legendary spells you cast cost {1} less to cast.\nExile two legendary cards from your graveyard: Until end of turn, each legendary card in your graveyard gains \"You may play this card from your graveyard.\"",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/f/e/fe28de73-76f3-4a9e-a020-dbe5921b9be5.jpg?1783932951",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/e/fe28de73-76f3-4a9e-a020-dbe5921b9be5.jpg?1783932951"
+    }
+  },
+  {
+    "name": "Krark-Clan Ironworks",
+    "mana_cost": "{4}",
+    "type_line": "Artifact",
+    "oracle_text": "Sacrifice an artifact: Add {C}{C}.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/c/6/c60174d6-1f9d-4870-b3db-34d6fcb3f6ab.jpg?1783944378",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/c/6/c60174d6-1f9d-4870-b3db-34d6fcb3f6ab.jpg?1783944378"
+    }
+  },
+  {
+    "name": "Kuldotha Rebirth",
+    "mana_cost": "{R}",
+    "type_line": "Sorcery",
+    "oracle_text": "As an additional cost to cast this spell, sacrifice an artifact.\nCreate three 1/1 red Goblin creature tokens.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/7/e/7ee07266-a95d-4cd8-9863-1664922e9490.jpg?1783941723",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/7/e/7ee07266-a95d-4cd8-9863-1664922e9490.jpg?1783941723"
+    }
+  },
+  {
+    "name": "Library of Alexandria",
+    "mana_cost": "",
+    "type_line": "Land",
+    "oracle_text": "{T}: Add {C}.\n{T}: Draw a card. Activate only if you have exactly seven cards in hand.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/e/e/ee266113-34ce-4189-84e7-ee2c86a2722c.jpg?1783948374",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/e/ee266113-34ce-4189-84e7-ee2c86a2722c.jpg?1783948374"
+    }
+  },
+  {
+    "name": "Lurrus of the Dream-Den",
+    "mana_cost": "{1}{W/B}{W/B}",
+    "type_line": "Legendary Creature — Cat Nightmare",
+    "oracle_text": "Companion — Each permanent card in your starting deck has mana value 2 or less. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)\nLifelink\nOnce during each of your turns, you may cast a permanent spell with mana value 2 or less from your graveyard.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/5/a/5ad36fb2-c44e-4085-ba0d-54277841ad3a.jpg?1783931010",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/a/5ad36fb2-c44e-4085-ba0d-54277841ad3a.jpg?1783931010"
+    }
+  },
+  {
+    "name": "Mana Crypt",
+    "mana_cost": "{0}",
+    "type_line": "Artifact",
+    "oracle_text": "At the beginning of your upkeep, flip a coin. If you lose the flip, this artifact deals 3 damage to you.\n{T}: Add {C}{C}.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/0/c/0cb33b46-4d1b-4f97-bfdc-d815aee111da.jpg?1783937544",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/0/c/0cb33b46-4d1b-4f97-bfdc-d815aee111da.jpg?1783937544"
+    }
+  },
+  {
+    "name": "Memory Jar",
+    "mana_cost": "{5}",
+    "type_line": "Artifact",
+    "oracle_text": "{T}, Sacrifice this artifact: Each player exiles all cards from their hand face down and draws seven cards. At the beginning of the next end step, each player discards their hand and returns to their hand each card they exiled this way.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/a/1/a15d33d6-7213-4482-a1be-ac0a73644af6.jpg?1783946221",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/a/1/a15d33d6-7213-4482-a1be-ac0a73644af6.jpg?1783946221"
+    }
+  },
+  {
+    "name": "Mind Twist",
+    "mana_cost": "{X}{B}",
+    "type_line": "Sorcery",
+    "oracle_text": "Target player discards X cards at random.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/e/e/eee9e106-a248-49d2-b8c8-6bbcd56ce739.jpg?1783948693",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/e/eee9e106-a248-49d2-b8c8-6bbcd56ce739.jpg?1783948693"
+    }
+  },
+  {
+    "name": "Mox Emerald",
+    "mana_cost": "{0}",
+    "type_line": "Artifact",
+    "oracle_text": "{T}: Add {G}.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/b/0/b0e1427c-05cd-465b-be59-97ed6e39f7ba.jpg?1783948663",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/0/b0e1427c-05cd-465b-be59-97ed6e39f7ba.jpg?1783948663"
+    }
+  },
+  {
+    "name": "Mox Jet",
+    "mana_cost": "{0}",
+    "type_line": "Artifact",
+    "oracle_text": "{T}: Add {B}.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/2/92bcd1ce-19b1-4d78-8b09-95242ca08d76.jpg?1783948663",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/2/92bcd1ce-19b1-4d78-8b09-95242ca08d76.jpg?1783948663"
+    }
+  },
+  {
+    "name": "Mox Pearl",
+    "mana_cost": "{0}",
+    "type_line": "Artifact",
+    "oracle_text": "{T}: Add {W}.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/8/e/8ebe4be7-e12a-4596-a899-fbd5b152e879.jpg?1783948663",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/e/8ebe4be7-e12a-4596-a899-fbd5b152e879.jpg?1783948663"
+    }
+  },
+  {
+    "name": "Mox Ruby",
+    "mana_cost": "{0}",
+    "type_line": "Artifact",
+    "oracle_text": "{T}: Add {R}.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/8/9/8945585f-4773-493d-a0fe-d707db910b38.jpg?1783948662",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/9/8945585f-4773-493d-a0fe-d707db910b38.jpg?1783948662"
+    }
+  },
+  {
+    "name": "Mox Sapphire",
+    "mana_cost": "{0}",
+    "type_line": "Artifact",
+    "oracle_text": "{T}: Add {U}.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/8/2/82da0972-b17b-4600-9efd-e9430a0db04b.jpg?1783948662",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/2/82da0972-b17b-4600-9efd-e9430a0db04b.jpg?1783948662"
+    }
+  },
+  {
+    "name": "Nadu, Winged Wisdom",
+    "mana_cost": "{1}{G}{U}",
+    "type_line": "Legendary Creature — Bird Wizard",
+    "oracle_text": "Flying\nCreatures you control have \"Whenever this creature becomes the target of a spell or ability, reveal the top card of your library. If it's a land card, put it onto the battlefield. Otherwise, put it into your hand. This ability triggers only twice each turn.\"",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/4/94b67489-5eb0-4406-9bf3-27e50dc632eb.jpg?1791803795",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/4/94b67489-5eb0-4406-9bf3-27e50dc632eb.jpg?1791803795"
+    }
+  },
+  {
+    "name": "Nexus of Fate",
+    "mana_cost": "{5}{U}{U}",
+    "type_line": "Instant",
+    "oracle_text": "Take an extra turn after this one.\nIf Nexus of Fate would be put into a graveyard from anywhere, reveal Nexus of Fate and shuffle it into its owner's library instead.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/f/0/f0aacf61-be23-400e-8e3c-5584b44df449.jpg?1783909936",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/0/f0aacf61-be23-400e-8e3c-5584b44df449.jpg?1783909936"
+    }
+  },
+  {
+    "name": "Oko, Thief of Crowns",
+    "mana_cost": "{1}{G}{U}",
+    "type_line": "Legendary Planeswalker — Oko",
+    "oracle_text": "+2: Create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\n+1: Target artifact or creature loses all abilities and becomes a green Elk creature with base power and toughness 3/3.\n−5: Exchange control of target artifact or creature you control and target creature an opponent controls with power 3 or less.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/3/4/3462a3d0-5552-49fa-9eb7-100960c55891.jpg?1791803810",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/4/3462a3d0-5552-49fa-9eb7-100960c55891.jpg?1791803810"
+    }
+  },
+  {
+    "name": "Peregrine Drake",
+    "mana_cost": "{4}{U}",
+    "type_line": "Creature — Drake",
+    "oracle_text": "Flying\nWhen this creature enters, untap up to five lands.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/9/4951863f-1c16-4d09-ba9a-f57dc3d81a20.jpg?1783946357",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/9/4951863f-1c16-4d09-ba9a-f57dc3d81a20.jpg?1783946357"
+    }
+  },
+  {
+    "name": "Punishing Fire",
+    "mana_cost": "{1}{R}",
+    "type_line": "Instant",
+    "oracle_text": "Punishing Fire deals 2 damage to any target.\nWhenever an opponent gains life, you may pay {R}. If you do, return this card from your graveyard to your hand.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/5/6/56e76f1c-5a07-455a-a3df-4c45b5b25b82.jpg?1783942141",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/6/56e76f1c-5a07-455a-a3df-4c45b5b25b82.jpg?1783942141"
+    }
+  },
+  {
+    "name": "Second Sunrise",
+    "mana_cost": "{1}{W}{W}",
+    "type_line": "Instant",
+    "oracle_text": "Each player returns to the battlefield all artifact, creature, enchantment, and land cards in their graveyard that were put there from the battlefield this turn.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/e/4e50ee7c-f2a2-4d49-a1cc-8233fd8dd0c5.jpg?1783944558",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/e/4e50ee7c-f2a2-4d49-a1cc-8233fd8dd0c5.jpg?1783944558"
+    }
+  },
+  {
+    "name": "Seeker of Skybreak",
+    "mana_cost": "{1}{G}",
+    "type_line": "Creature — Elf",
+    "oracle_text": "{T}: Untap target creature.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/b/4/b4bb98ba-d599-4597-911c-2b472fa8817c.jpg?1783946612",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/4/b4bb98ba-d599-4597-911c-2b472fa8817c.jpg?1783946612"
+    }
+  },
+  {
+    "name": "Sinkhole",
+    "mana_cost": "{B}{B}",
+    "type_line": "Sorcery",
+    "oracle_text": "Destroy target land.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/0/4/04b31611-9053-4eaf-b392-21bb644fef5f.jpg?1783948690",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/0/4/04b31611-9053-4eaf-b392-21bb644fef5f.jpg?1783948690"
+    }
+  },
+  {
+    "name": "Skullclamp",
+    "mana_cost": "{1}",
+    "type_line": "Artifact — Equipment",
+    "oracle_text": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/5/5/55318397-de3c-47ea-a088-72a24df5c8fa.jpg?1783944419",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/5/55318397-de3c-47ea-a088-72a24df5c8fa.jpg?1783944419"
+    }
+  },
+  {
+    "name": "Sojourner's Companion",
+    "mana_cost": "{7}",
+    "type_line": "Artifact Creature — Salamander",
+    "oracle_text": "Affinity for artifacts\nArtifact landcycling {2} ({2}, Discard this card: Search your library for an artifact land card, reveal it, put it into your hand, then shuffle.)",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/8/c/8c6af084-eee7-4259-a58b-a866e0cf171b.jpg?1783926801",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/c/8c6af084-eee7-4259-a58b-a866e0cf171b.jpg?1783926801"
+    }
+  },
+  {
+    "name": "Sorin, Imperious Bloodlord",
+    "mana_cost": "{2}{B}",
+    "type_line": "Legendary Planeswalker — Sorin",
+    "oracle_text": "+1: Target creature you control gains deathtouch and lifelink until end of turn. If it's a Vampire, put a +1/+1 counter on it.\n+1: You may sacrifice a Vampire. When you do, Sorin deals 3 damage to any target and you gain 3 life.\n−3: You may put a Vampire creature card from your hand onto the battlefield.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/f/9f764be3-dd3f-44b1-a4a6-807d1387590b.jpg?1790109494",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/f/9f764be3-dd3f-44b1-a4a6-807d1387590b.jpg?1790109494"
+    }
+  },
+  {
+    "name": "Stirring Bard",
+    "mana_cost": "{3}{R}",
+    "type_line": "Creature — Dragon Bard",
+    "oracle_text": "Defender\nWhen this creature enters, you take the initiative.\nMantle of Inspiration — {T}: Target creature gains menace and haste until end of turn.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/d/0/d06d9d83-d1e6-4499-a1ac-6f865159f6b6.jpg?1783922729",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/0/d06d9d83-d1e6-4499-a1ac-6f865159f6b6.jpg?1783922729"
+    }
+  },
+  {
+    "name": "Strip Mine",
+    "mana_cost": "",
+    "type_line": "Land",
+    "oracle_text": "{T}: Add {C}.\n{T}, Sacrifice this land: Destroy target land.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/1/917e98db-a0c4-4836-9e4b-3fda142eedf6.jpg?1783948353",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/1/917e98db-a0c4-4836-9e4b-3fda142eedf6.jpg?1783948353"
+    }
+  },
+  {
+    "name": "Summer Bloom",
+    "mana_cost": "{1}{G}",
+    "type_line": "Sorcery",
+    "oracle_text": "You may play up to three additional lands this turn.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/3/5/35d78f4e-d95d-49bc-9971-06a68a4e35fd.jpg?1783946980",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/5/35d78f4e-d95d-49bc-9971-06a68a4e35fd.jpg?1783946980"
+    }
+  },
+  {
+    "name": "Temporal Fissure",
+    "mana_cost": "{4}{U}",
+    "type_line": "Sorcery",
+    "oracle_text": "Return target permanent to its owner's hand.\nStorm (When you cast this spell, copy it for each spell cast before it this turn. You may choose new targets for the copies.)",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/7/97949c53-aef7-4c0c-b846-8d4003193ced.jpg?1783944883",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/7/97949c53-aef7-4c0c-b846-8d4003193ced.jpg?1783944883"
+    }
+  },
+  {
+    "name": "Time Vault",
+    "mana_cost": "{2}",
+    "type_line": "Artifact",
+    "oracle_text": "This artifact enters tapped.\nThis artifact doesn't untap during your untap step.\nIf you would begin your turn while this artifact is tapped, you may skip that turn instead. If you do, untap this artifact.\n{T}: Take an extra turn after this one.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/0/902441dc-c976-4c92-b897-6376eaa0fe38.jpg?1783948660",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/0/902441dc-c976-4c92-b897-6376eaa0fe38.jpg?1783948660"
+    }
+  },
+  {
+    "name": "Time Walk",
+    "mana_cost": "{1}{U}",
+    "type_line": "Sorcery",
+    "oracle_text": "Take an extra turn after this one.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/e/0/e0139f60-d48e-46fb-9f5a-1e3d7558c834.jpg?1783948701",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/0/e0139f60-d48e-46fb-9f5a-1e3d7558c834.jpg?1783948701"
+    }
+  },
+  {
+    "name": "Tolarian Academy",
+    "mana_cost": "",
+    "type_line": "Legendary Land",
+    "oracle_text": "{T}: Add {U} for each artifact you control.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/a/d/ad7ac9a5-340f-4509-826c-7b9416d47887.jpg?1783946296",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/a/d/ad7ac9a5-340f-4509-826c-7b9416d47887.jpg?1783946296"
+    }
+  },
+  {
+    "name": "Tree of Tales",
+    "mana_cost": "",
+    "type_line": "Artifact Land",
+    "oracle_text": "{T}: Add {G}.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/4/94db07aa-43d3-41b5-924e-60f1756b9c69.jpg?1783944493",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/4/94db07aa-43d3-41b5-924e-60f1756b9c69.jpg?1783944493"
+    }
+  },
+  {
+    "name": "Underdark Explorer",
+    "mana_cost": "{4}{B}",
+    "type_line": "Creature — Lizard Warrior",
+    "oracle_text": "Menace (This creature can't be blocked except by two or more creatures.)\nWhen this creature enters, you take the initiative.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/a/2/a2bf9736-b5f5-4fd4-8406-9f57fefd86e7.jpg?1783922750",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/a/2/a2bf9736-b5f5-4fd4-8406-9f57fefd86e7.jpg?1783922750"
+    }
+  },
+  {
+    "name": "Vicious Battlerager",
+    "mana_cost": "{3}{B}",
+    "type_line": "Creature — Dwarf Barbarian",
+    "oracle_text": "When this creature enters, you take the initiative.\nSpiked Retribution — Whenever this creature becomes blocked by a creature, that creature's controller loses 5 life.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/2/0/20f939d8-3d41-4d8b-baea-7f022104c704.jpg?1783922751",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/0/20f939d8-3d41-4d8b-baea-7f022104c704.jpg?1783922751"
+    }
+  },
+  {
+    "name": "White Plume Adventurer",
+    "mana_cost": "{2}{W}",
+    "type_line": "Creature — Orc Cleric",
+    "oracle_text": "When this creature enters, you take the initiative.\nAt the beginning of each opponent's upkeep, untap a creature you control. If you've completed a dungeon, untap all creatures you control instead.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/b/2/b256ddc8-8b12-434c-a610-1a872e948f2f.jpg?1783922800",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/2/b256ddc8-8b12-434c-a610-1a872e948f2f.jpg?1783922800"
+    }
+  },
+  {
+    "name": "Wilderness Reclamation",
+    "mana_cost": "{3}{G}",
+    "type_line": "Enchantment",
+    "oracle_text": "At the beginning of your end step, untap all lands you control.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/5/4/54af08f7-9c6c-464e-b2f7-2b5803f36481.jpg?1783933661",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/4/54af08f7-9c6c-464e-b2f7-2b5803f36481.jpg?1783933661"
+    }
+  },
+  {
+    "name": "Wildgrowth Walker",
+    "mana_cost": "{1}{G}",
+    "type_line": "Creature — Elemental",
+    "oracle_text": "Whenever a creature you control explores, put a +1/+1 counter on this creature and you gain 3 life.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/5/2/52e4c0f8-d5f0-4224-9974-190606911480.jpg?1796037979",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/2/52e4c0f8-d5f0-4224-9974-190606911480.jpg?1796037979"
+    }
+  },
+  {
+    "name": "Yawgmoth's Bargain",
+    "mana_cost": "{4}{B}{B}",
+    "type_line": "Enchantment",
+    "oracle_text": "Skip your draw step.\nPay 1 life: Draw a card.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/8/6/86901bf2-7722-43f8-b879-7a30630371fa.jpg?1783946070",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/6/86901bf2-7722-43f8-b879-7a30630371fa.jpg?1783946070"
+    }
+  },
+  {
+    "name": "Dockside Extortionist",
+    "mana_cost": "{1}{R}",
+    "type_line": "Creature — Goblin Pirate",
+    "oracle_text": "When this creature enters, create X Treasure tokens, where X is the number of artifacts and enchantments your opponents control. (Treasure tokens are artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/5/7/571bc9eb-8d13-4008-86b5-2e348a326d58.jpg?1783932806",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/7/571bc9eb-8d13-4008-86b5-2e348a326d58.jpg?1783932806"
+    }
+  },
+  {
+    "name": "Golos, Tireless Pilgrim",
+    "mana_cost": "{5}",
+    "type_line": "Legendary Artifact Creature — Scout",
+    "oracle_text": "When Golos enters, you may search your library for a land card, put that card onto the battlefield tapped, then shuffle.\n{2}{W}{U}{B}{R}{G}: Exile the top three cards of your library. You may play them this turn without paying their mana costs.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/1/f/1fa48620-4c3d-4f75-be1f-c12c4aa59f51.jpg?1783932945",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/1/f/1fa48620-4c3d-4f75-be1f-c12c4aa59f51.jpg?1783932945"
+    }
+  },
+  {
+    "name": "Iona, Shield of Emeria",
+    "mana_cost": "{6}{W}{W}{W}",
+    "type_line": "Legendary Creature — Angel",
+    "oracle_text": "Flying\nAs Iona enters, choose a color.\nYour opponents can't cast spells of the chosen color.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/6/2/62458cfe-7231-4e09-b398-9c4d9330d08e.jpg?1783942173",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/2/62458cfe-7231-4e09-b398-9c4d9330d08e.jpg?1783942173"
+    }
+  },
+  {
+    "name": "Jeweled Lotus",
+    "mana_cost": "{0}",
+    "type_line": "Artifact",
+    "oracle_text": "{T}, Sacrifice this artifact: Add three mana of any one color. Spend this mana only to cast your commander.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/3/c/3c7de64b-3dc8-47dd-8999-4353b5a3a06f.jpg?1783928755",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/c/3c7de64b-3dc8-47dd-8999-4353b5a3a06f.jpg?1783928755"
+    }
+  },
+  {
+    "name": "Land Tax",
+    "mana_cost": "{W}",
+    "type_line": "Enchantment",
+    "oracle_text": "At the beginning of your upkeep, if an opponent controls more lands than you, you may search your library for up to three basic land cards, reveal them, put them into your hand, then shuffle.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/d/5/d53b20b0-67bc-4587-817b-efbf21cb2512.jpg?1783948083",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/5/d53b20b0-67bc-4587-817b-efbf21cb2512.jpg?1783948083"
+    }
+  },
+  {
+    "name": "Leovold, Emissary of Trest",
+    "mana_cost": "{B}{G}{U}",
+    "type_line": "Legendary Creature — Elf Advisor",
+    "oracle_text": "Each opponent can't draw more than one card each turn.\nWhenever you or a permanent you control becomes the target of a spell or ability an opponent controls, you may draw a card.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/9/49bb0ad3-1082-41f1-82a4-52a4006cc9b6.jpg?1783937339",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/9/49bb0ad3-1082-41f1-82a4-52a4006cc9b6.jpg?1783937339"
+    }
+  },
+  {
+    "name": "Limited Resources",
+    "mana_cost": "{W}",
+    "type_line": "Enchantment",
+    "oracle_text": "When this enchantment enters, each player chooses five lands they control and sacrifices the rest.\nPlayers can't play lands as long as ten or more lands are on the battlefield.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/2/0/20ae3609-a3cc-486c-94f6-b8f647adfb47.jpg?1783946531",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/0/20ae3609-a3cc-486c-94f6-b8f647adfb47.jpg?1783946531"
+    }
+  },
+  {
+    "name": "Mind's Desire",
+    "mana_cost": "{4}{U}{U}",
+    "type_line": "Sorcery",
+    "oracle_text": "Shuffle your library. Then exile the top card of your library. Until end of turn, you may play that card without paying its mana cost.\nStorm (When you cast this spell, copy it for each spell cast before it this turn.)",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/3/c/3c7474e1-cfae-4867-a11a-d5cf9ff7ea5f.jpg?1783944885",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/c/3c7474e1-cfae-4867-a11a-d5cf9ff7ea5f.jpg?1783944885"
+    }
+  },
+  {
+    "name": "Prophet of Kruphix",
+    "mana_cost": "{3}{G}{U}",
+    "type_line": "Creature — Human Wizard",
+    "oracle_text": "Untap all creatures and lands you control during each other player's untap step.\nYou may cast creature spells as though they had flash.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/5/45de923f-fdab-460c-96f4-f62aefa9ad73.jpg?1783939727",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/5/45de923f-fdab-460c-96f4-f62aefa9ad73.jpg?1783939727"
+    }
+  },
+  {
+    "name": "Rofellos, Llanowar Emissary",
+    "mana_cost": "{G}{G}",
+    "type_line": "Legendary Creature — Elf Druid",
+    "oracle_text": "{T}: Add {G} for each Forest you control.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/6/a/6aa5cc65-f8f1-4f6f-8b4e-2fedccbda684.jpg?1783946059",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/a/6aa5cc65-f8f1-4f6f-8b4e-2fedccbda684.jpg?1783946059"
+    }
+  },
+  {
+    "name": "Sundering Titan",
+    "mana_cost": "{8}",
+    "type_line": "Artifact Creature — Golem",
+    "oracle_text": "When this creature enters or leaves the battlefield, choose a land of each basic land type, then destroy those lands.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/3/e/3e4bd552-e629-41a4-868f-d656187317b7.jpg?1783944418",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/e/3e4bd552-e629-41a4-868f-d656187317b7.jpg?1783944418"
+    }
+  },
+  {
+    "name": "Time Spiral",
+    "mana_cost": "{4}{U}{U}",
+    "type_line": "Sorcery",
+    "oracle_text": "Exile Time Spiral. Each player shuffles their hand and graveyard into their library, then draws seven cards. You untap up to six lands.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/f/3/f3d62dbd-63db-4ac9-950f-9852627f23f2.jpg?1783946354",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/3/f3d62dbd-63db-4ac9-950f-9852627f23f2.jpg?1783946354"
+    }
+  },
+  {
+    "name": "Trade Secrets",
+    "mana_cost": "{1}{U}{U}",
+    "type_line": "Sorcery",
+    "oracle_text": "Target opponent draws two cards, then you draw up to four cards. That opponent may repeat this process as many times as they choose.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/e/9/e92e197e-ef7e-46bb-9533-5f9819d545b2.jpg?1783945076",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/9/e92e197e-ef7e-46bb-9533-5f9819d545b2.jpg?1783945076"
+    }
+  },
+  {
+    "name": "Worldgorger Dragon",
+    "mana_cost": "{3}{R}{R}{R}",
+    "type_line": "Creature — Nightmare Dragon",
+    "oracle_text": "Flying, trample\nWhen this creature enters, exile all other permanents you control.\nWhen this creature leaves the battlefield, return the exiled cards to the battlefield under their owners' control.",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/9/99783a2b-a95a-457b-82d6-001933aee5ec.jpg?1783945115",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/9/99783a2b-a95a-457b-82d6-001933aee5ec.jpg?1783945115"
+    }
   }
 ]
